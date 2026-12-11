@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-editorial: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-hand: "Caveat", cursive;
+
+  --color-cream: #FAF7F2;
+  --color-cream-deep: #F1EAE0;
+  --color-gold: #C9A45C;
+  --color-gold-light: #E8D5A7;
+  --color-amber-warm: #C88A36;
+  --color-velvet: #5B0A16;
+  --color-velvet-deep: #32040B;
+  --color-charcoal: #1C1C1C;
+}
+
+@layer base {
+  html {
+    background-color: #FAF7F2;
+    color: #1C1C1C;
+    font-family: "Inter", system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}
+
+.font-playfair {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-cormorant {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-handwriting {
+  font-family: "Caveat", cursive;
+}
+
+/* Luxury theater velvet fold pattern */
+.velvet-curtain-left {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(22, 2, 5, 0.72) 0px,
+      rgba(107, 15, 26, 0.85) 26px,
+      rgba(148, 22, 38, 0.92) 48px,
+      rgba(72, 7, 15, 0.9) 74px,
+      rgba(22, 2, 5, 0.78) 96px
+    ),
+    radial-gradient(circle at 30% 40%, #8e1526 0%, #3a040c 70%, #1a0205 100%);
+  box-shadow: inset -28px 0 60px rgba(0, 0, 0, 0.65);
+}
+
+.velvet-curtain-right {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(22, 2, 5, 0.78) 0px,
+      rgba(72, 7, 15, 0.9) 22px,
+      rgba(148, 22, 38, 0.92) 48px,
+      rgba(107, 15, 26, 0.85) 70px,
+      rgba(22, 2, 5, 0.72) 96px
+    ),
+    radial-gradient(circle at 70% 40%, #8e1526 0%, #3a040c 70%, #1a0205 100%);
+  box-shadow: inset 28px 0 60px rgba(0, 0, 0, 0.65);
+}
+
+/* 3D perspective helpers */
+.perspective-1600 {
+  perspective: 1600px;
+}
+
+.perspective-2200 {
+  perspective: 2200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Subtle paper grain overlay */
+.editorial-paper {
+  background-color: #FAF7F2;
+  background-image:
+    radial-gradient(rgba(201, 164, 92, 0.09) 1px, transparent 0),
+    radial-gradient(rgba(28, 28, 28, 0.03) 1px, transparent 0);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+/* Film sprocket perforations */
+.film-sprockets {
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 8px,
+    #FAF7F2 8px,
+    #FAF7F2 18px,
+    transparent 18px,
+    transparent 26px
+  );
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 164, 92, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 164, 92, 0.75);
+}
